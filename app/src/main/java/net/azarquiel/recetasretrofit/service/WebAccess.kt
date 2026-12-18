@@ -4,8 +4,8 @@ import retrofit2.Retrofit
 import retrofit2.converter.gson.GsonConverterFactory
 
 object WebAccess {
-    const val BASE_URL = "http://www.ies-azarquiel.es/paco/apirecetas/"
-    const val IMG_URL = "http://www.ies-azarquiel.es/paco/apirecetas"
+    const val BASE_URL = "http://localhost/api/apirecetas/"
+    const val IMG_URL = "http://localhost/api/apirecetas"
 
     val recetasService: RecetasService by lazy {
         Retrofit.Builder()
